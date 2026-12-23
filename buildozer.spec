@@ -17,7 +17,7 @@ orientation = portrait
 fullscreen = 0
 
 android.api = 34
-android.minapi = 23
+android.minapi = 26
 android.ndk_api = 26
 android.ndk = 25b
 android.archs = arm64-v8a, armeabi-v7a
