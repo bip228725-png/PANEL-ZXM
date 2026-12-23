@@ -1,0 +1,48 @@
+    SETEDIT CÓDIGOS ATUALIZADO 1.1.1.2
+⚙️OBJETIVO DO CÓDIGO MELHORAR SENSIBILIDADE DOS JOGOS
+                  09/03/2022
+              🚀 SYSTEM TABLE🚀
+
+              🔍PLEITION FF YOUTUBE 👇
+
+               reiniciar o celular
+
+
+custom_user_screen_resolution = 1280x720
+
+long_press_home_key = launch_google_search
+
+long_press_menu_key_when_lock = turn_on_torch
+
+ro.max.fling_velocity = 12000
+
+ro.min.fling_velocity  = 11000
+
+transition_animation_scale=1.0
+
+screen_screen_size = 3000
+
+screen_SurfaceView-com.dts.freefireth-FFMainActivity=
+9999999999999999999999999999999999999999999
+
+SurfaceView-com.dts.freefireth-FFMainActivity  = 9999999999999999999999999999999999999999999
+
+custom.touch.density.up= 750
+
+
+ro.produto.densidade.up = 10
+
+
+ro.product.multi_touch_enabled=true
+
+
+ro.sf.lcd.density=500
+
+
+Pixel.Densidade=375
+
+persist.dash.max.rep.resolution= 1920x1080
+
+windowsmgr.max_events_per_sec=90
+
+ windowsmgr.support_rotation_270=true

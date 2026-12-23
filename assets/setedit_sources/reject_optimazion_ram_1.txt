@@ -1,0 +1,16 @@
+RAM FLUSH
+
+ro.config.low_ram = true
+ro.lmk.low_ram = true
+force_clk_on  = "1"
+thermal_pwrlevel  = "0"
+force_bus_on  = "1"
+force_no_nap  = "1"
+devfreq/powervrboost  = "4"
+
+force_rail_on  = "1"
+bus_split  = "1"
+throttling  = "0"
+enable_lmk = "1"
+enable_adaptive_lmk = "1"
+{lmk}minfree = "21816,29088,36360,43632,50904,65448"

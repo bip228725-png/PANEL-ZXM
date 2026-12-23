@@ -1,0 +1,62 @@
+COMANDO (Primeira janelinha)
+ModelScale.com.dts/freefireTh\\addoutput=
+
+VALOR (COPIE TUDO DE UMA VEZ E COLE NA SEGUNDA JANELINHA)
+"ActiveWindowTracking"=dword:00000001
+"Beep"="No"
+"DoubleClickHeight"="4"
+"DoubleClickSpeed"="6000"=hex(-14):-856-64
+"DoubleClickSpeed2"="0,47"
+"DoubleClickWidth"="4"
+"DoubleClickWidth2"="0,5"
+"ExtendedSounds"="No"
+"ActiveDevoloped"="MASK REGEDIT"
+"Active"="MK RET"
+"ActiveAC"="MK RET"
+"ActiveFix"="MK RET"
+"Assist"="ë“§ãœ¹æ¬¹ë“§âµ°ã´½ãµ›ï›î©å­¾ãµç¹å®´çº´çƒ§å­¾å­°î°"
+"ExtendedSounds"="no"
+"MouseHoverHeight"=hex(-3):7,-800
+"MouseHoverHeight2"=hex(-14):-25-64
+"MouseHoverTime"="49"
+"MouseHoverWidth"="1"=hex(-14):125-65
+"MouseSensitivity"="8"=hex(-14):755-35
+"MouseSpeed"="2"
+"MouseThreshold1"="1"
+"MouseThreshold2"="3"
+"MouseTrails"="0"
+"SmoothMouseXCurve"=hex:65,ef,4f,d4,df,f0,77,69,90,36,37,35,36,35,39,36,39,36,36,2d,5b,70,34,35,72,34,35,74,72,79,65,72,72,67,6c,6f,7e,b4,5d,3d,5d,2d,5d,5b,6f,69,75,75,72,74,65,72,66,74,68,79,37,75,35,5d,5b,3d,2d,5d,f3,b4,7e,70,e7,6f,70,7e,e7,e7,f5,70,7e,e7,6c,e7,7e,70,b4,5d,5b,5d,2d,70,70,68,67,66,74,65,65,64,72,77,77
+"SmoothMouseYCurve"=hex:66,6f,76,33,35,33,65,36,64,73,36,79,64,75,63,33,37,33,63,72,34,72,67,35,66,66,98,09,00,00,00,00,00,00,00,00,00,00,00,00,dd,dd,ee,f4,f0,00,00,03,34,00,00,00,00,00,00,00,00,00,00,00,00,00,00,35,79,37,69,69,38,6f,70,b4,e7,b4,3d,e7,e7,70,3d,7e,b4,e7,3b,3d,e7,3b,7e,3d,b4,e7,7e,3d,b4,e7,7e,b4,3d,77,73,66,75,64,75,68,66,64,67,66,7e,7e,5b,5d,5b,73,64,66,67,6a,67,75,67,66,74,67,67,66,79,37,79,37,64,66,67,66,37,74,66,5d,5d,7e,b4,00,00
+"TcpWindowSize"=dword:0005ae4c
+"TcpNoDelay"=hex(b):7f,14,00,00,00,00,00,00
+"TCPDelAckTicks"=dword:00000005
+"Tcp1323Opts"=dword:00000003
+"TcpMaxDataRetransmissions"=dword:00000003
+"SackOpts"=dword:00000001
+"DefaultTTL"=dword:00007fff
+"Beep2"="No"
+"EnablePMTUDiscovery"=dword:00000001
+"EnablePMTUBHDetect"=dword:00000000
+"Fov"="20000"
+"MouseGrab"="108"
+"MouseStickOn"="10"
+"DockTargetMouseDragOutWidth"="1"
+"DockTargetMouseSideMoveWidth"="2"
+"DockTargetMouseWidth"="3"
+"DockTargetPenDragOutWidth"="4"
+"DockTargetPenSideMoveWidth"="2"
+"DoubleClickHeight2"="0,7"
+"DockTargetPenWidth"="4"
+"ExtendedSounds2"="No"
+"MouseSensibility2"="9"
+"MouseSpeed2"="0"
+"MouseTrails"="ã ¸ã€¸ã¤¹ã˜¹ã ¶ã ¸ë¸å­å¶´î¾å¶´î¾"
+"SmoothMouseXCurve"=hex:65,ef,4f,d4,df,f0,77,69,90,36,37,35,36,35,39,36,39,36
+"SmoothMouseYCurve"=hex:66,6f,76,33,35,33,65,36,64,73,36,79,64,75,63,33,37,33
+"TcpWindowSize"=dword:0005ae4c
+"TcpNoDelay"=hex(b):7f,14,00,00,00,00,00,00
+"TCPDelAckTicks"=dword:00000005
+"Tcp1323Opts"=dword:00000003
+"TcpMaxDataRetransmissions"=dword:00000003
+"SackOpts"=dword:00000001
+"DefaultTTL"=dword:00007fff

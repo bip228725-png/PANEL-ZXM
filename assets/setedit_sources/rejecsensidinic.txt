@@ -1,0 +1,7 @@
+MELHORIA DE SENSI
+Xdpi=control
+Ydpi=control
+XYdpi=control
+Xdpi_control=control
+Ydpi_control=control
+XYdpi_control=control

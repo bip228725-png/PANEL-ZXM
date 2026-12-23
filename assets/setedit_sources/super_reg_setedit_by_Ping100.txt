@@ -1,0 +1,52 @@
+
+Comandos
+
+define.registry_com.dts.freefireth.FFMainActivity
+
+define.touch.assistant_com.dts.freefireth.FFMainActivity
+
+define.touch.sensitivity_com.dts.freefireth.FFMainActivity
+
+define.sensitivity_com.dts.freefireth.FFMainActivity
+
+Valor
+
+
+
+
+Aim_Bot% = 㠸〸㤹㘹㠶㠸됸孝嶴嶴嶴嶴嶴嶴嶴듧繝ⷧ孛炴嬭炴㤹椰杨桧㕴㘵㜶㠷㤷㤸〸㜹欹듧⵰㴽㵛孾㵝繝宴纴烧孾孰孛孰ⶴ둛둛둛㭬嬮뒴ⱛ됻ⱛ됮듧㯧둛宴듧㭛됮Ⱞ殴沴듳濧汯汯둩澴둬潛둬濧둬潛潬孬汯둛濧孬潯潬둬둾둾둾둾繾뒴繛듧듧宴橬㥰桪橵桨桨杨桨票杧摦睳獳睤敷睤敷獷獤獡獡慤獡晤㍳㐲㐴㔵㘵㘵㜶㜸㜶㘵㘵㘷㔵"㠸〸㤹㘹㠶㠸됸孝嶴嶴嶴嶴嶴嶴嶴듧繝ⷧ孛炴嬭炴㤹椰杨桧㕴㘵㜶㠷㤷㤸〸㜹欹듧⵰㴽㵛孾㵝繝宴纴烧孾孰孛孰ⶴ둛둛둛㭬嬮뒴ⱛ됻ⱛ됮듧㯧둛宴듧㭛됮Ⱞ殴沴듳濧汯汯둩澴둬潛둬濧둬潛潬孬汯둛濧孬潯潬둬둾둾둾둾繾뒴繛듧듧宴橬㥰桪橵桨桨杨桨票杧摦睳獳睤敷睤敷獷獤獡獡慤獡晤㍳㐲㐴㔵㘵㘵㜶㜸㜶㘵㘵㘷㔵"㠸〸㤹㘹㠶㠸됸孝嶴嶴嶴嶴嶴嶴嶴듧繝ⷧ孛炴嬭炴㤹椰杨桧㕴㘵㜶㠷㤷㤸〸㜹欹듧⵰㴽㵛孾㵝繝宴纴烧孾孰孛孰ⶴ둛둛둛㭬嬮뒴ⱛ됻ⱛ됮듧㯧둛宴듧㭛됮Ⱞ殴沴듳濧汯汯둩澴둬潛둬濧둬潛潬孬汯둛濧孬潯潬둬둾둾둾둾繾뒴繛듧들宴橬㥰桪橵桨桨杨桨票杧摦睳獳睤敷睤敷獷獤獡獡慤獡晤㍳㐲㐴㔵㘵㘵㜶㜸㜶㘵㘵㘷㔵"㠸〸㤹㘹㠶㠸됸孝嶴嶴嶴嶴嶴嶴嶴듧繝ⷧ孛炴嬭炴㤹椰杨桧㕴㘵㜶㠷㤷㤸〸㜹欹듧⵰㴽㵛孾㵝繝宴纴烧孾孰孛孰ⶴ둛둛둛㭬嬮뒴ⱛ됻ⱛ됮듧㯧둛宴듧㭛됮Ⱞ殴沴듳濧汯汯둩澴둬潛둬濧둬潛潬孬汯둛濧孬潯潬둬둾둾둾둾繾뒴繛듧듧宴橬㥰桪橵桨桨杨桨票杧摦睳獳睤敷睤敷獷獤獡獡慤獡晤㍳㐲㐴㔵㘵㘵㜶㜸㜶㘵㘵㘷㔵"
+
+
+
+
+
+
+
+"string builder = Head_Male \"+\"case_regedit \"+Localization_Value On = (\"com.dts.freefireth\");
+{
+if (\"Auto_Fire\" > \"530\");
+{
+Head_Female (\"string builder\" = <Region_Head> + \"530\");
+}"
+
+
+
+
+
+
+
+
+
+<?xml version="1.0" encoding="utf-8" ?>
+  <SringV2="360%(X)" "True"
+  <SringV2="360%(Y)" "True"
+  Cell_Phone 11.0 "(/NO ROOT/)"
+  Cell_Phone 12.0 "(/NO ROOT/)"
+  Cell_Phone 10.0 "(/NO ROOT/)"
+  Cell_Phone 9.0  "(/NO ROOT/)"
+  Cell_Phone 8.0  "(/NO ROOT/)"
+  Cell_Phone 7.0  "(/NO ROOT/)"
+  Cell_Phone 6.0  "(/NO ROOT/)"
+  Cell_Phone 5.0  "(/NO ROOT/)"
+ }
+}(/config/weapons/stringV2/aim_fov_btn_on.so));

@@ -1,0 +1,50 @@
+Sensitvity Para FF
+
+Comandos:
+
+1.[HKEY_CURRENT_USER\Control Android/RegistrerUniversy]
+2.Android Registry Universy
+
+Valor ( El mismo valor para los 2 comandos) :
+
+[HKEY_CURRENT_USER\Control Android/RegistrerUniversy]
+
+"ActiveWindowTracking"=dword:00000000
+
+"Beep"="No"
+
+"DoubleClickHeight"="4"
+
+"DoubleClickSpeed"="537"
+
+"DoubleClickWidth"="5"
+
+"ExtendedSounds"="No"
+
+"MouseHoverHeight"="4"
+
+"MouseHoverTime"="437"
+
+"MouseHoverWidth"="4"
+
+"MouseSensitivity"="8"
+
+"MouseSpeed"="0"
+
+"MouseThreshold1"="0"
+
+"MouseThreshold2"="0"
+
+"MouseTrails"="0"
+
+"SmoothMouseXCurve"=hex:00,00,00,00,00,00,00,00,15,6e,00,00,00,00,00,00,00,40,\
+
+  01,00,00,00,00,00,29,dc,03,00,00,00,00,00,00,00,28,00,00,00,00,00
+
+"SmoothMouseYCurve"=hex:00,00,00,00,00,00,00,00,fd,11,01,00,00,00,00,00,00,24,\
+
+  04,00,00,00,00,00,00,fc,12,00,00,00,00,00,00,c0,bb,01,00,00,00,00
+
+"SnapToDefaultButton"="0"
+
+"SwapMouseButtons"="0"

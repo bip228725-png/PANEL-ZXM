@@ -1,0 +1,18 @@
+em system table adicionem
+
+ro.kernel.qemu = 0
+ro.kernel.qemu.gles = 2
+persist.demo.hdmirotationlock = false
+ro.overclock.ram = 6275401127790348970
+ro.perforcnt.batt.max = 17500
+ro.interface.batterymeter.min = 100
+ro.product.cpu.Kryo = 680
+ro.gpu.vendor = arm
+ro.total.system.ram = 16GB
+ro.product.architechture = octa-core=1x3.0 GHz Kryo 680 & 3x2.42 GHz Kryo 680 & 4x1.80 GHz Kryo 680
+ro.product.hardware = Snapdragon 888
+ro.product.system.hardware = Snapdragon 888
+
+esse metodo vai melhorar mais um pouco da performance dos seus app e pra aqueles que nao acredita faz o teste de benchmark e tire suas duvidas
+
+by 3dy

@@ -1,0 +1,8 @@
+*Comandos SetEdit em System Table:*
+System table
+ro.config.hw.quickpoweron = true
+boot.fps = 25
+debug.sf.nobootanimation = 1
+windowsmgr.max_events_per_sec = 100
+touch.presure.scale = 0,001
+#NotasApp

@@ -1,0 +1,24 @@
+Em system table adicionem
+
+windowsmgr.max_events_per_sec = 150
+debug.sf.hw = 1
+debug.performance.tuning = 1
+debug.overlayui.enable = 1
+debug.egl.hw = 1
+debug.egl.prifiler = 1
+gputunner_switch = true
+hw.accelerate = true
+
+
+Em global table adicionem
+
+ram_expand_size = 4096
+gputunner_switch = true
+
+
+
+o metodo vai aumetar a performance da sua gpu assim mostrando mais fluidez pra rajada/tank/jogos/geral e tbm vai aumentar sua memoria ram
+
+(memoria ram plus funciona mais em marca da samsumg)
+
+by 3dy

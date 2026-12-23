@@ -1,0 +1,48 @@
+
+
+com.dts.freefireth=
+  sensibility_Impulse_Key : NUMPAD 335.5
+  sensibility_Instant_Stop_Key : NUMPAD 335.6
+  Kill_All_headshot_Key : NUMPAD
+Principal :
+  Full_God_Mode : false
+  Fast_Movement : false
+  Dano_Mod : 0,72
+  Corpo a corpo_Damage : 1
+  sensitivityY_Gravidade : 9,82
+  Ped_Amount : 1
+  AIMBOT_Amount : 1
+Armas :
+  Fast_Reload : false
+  Super_Impulse : false
+  Ultra_Penetration : false
+  No_Spread : false
+  No_Recoil : false
+  Mira_FOV : 40
+ESP :
+  Ativar : falso
+  Boxes3D : false
+  Show_Peds : false
+  Show_Players : false
+  ESP_Max_Distance : 500
+
+
+touch= ( i );
+					Vector3 shitterPosition = ENTITY :: GET_ENTITY_COORDS ( shitterPed , false );
+ char ClementFragile [ 64 ];
+					sprintf_s ( ClementFragile , "x: %f\ny: %f \nz: %f" , shitterPosition . x , shitterPosition . y , shitterPosition . z)
+
+Xdpi=stick to everything
+doze.display.supported=true
+doze.use.accelerometer=0
+doze.pulse.brightness=5
+doze.pulse.delay.in=200
+doze.pulse.duration.in=1000
+doze.pulse.duration.out=1000
+doze.pulse.duration.visible=3000
+doze.pulse.proxcheck=0
+doze.pulse.schedule=1s,10s,30s,60s,120s,180s
+doze.pulse.schedule.resets=3
+doze.pulse.sigmotion=0
+doze.shake.acc.threshold=10
+debug.doze.component=0

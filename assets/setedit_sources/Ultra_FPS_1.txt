@@ -1,0 +1,15 @@
+   ANTES DE TUDO VEJA O TUTORIAL DE COMO COLOCAR OS COMANDOS NO SETDIT PREMIUM!!!
+
+COMANDOS ULTRA FPS
+       👇
+
+ro.vendor.smart_dfps = disable
+
+stable.fps.enable = true
+
+dont.lower.fps = true
+
+stabilizer.fps = true
+
+@mt7xv
+discord.gg/realsensi

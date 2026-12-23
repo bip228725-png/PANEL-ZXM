@@ -1,0 +1,48 @@
+Disclaimer from source: claims to change game sensitivity and aim.
+FF NORMAL: define.touch.sensitivity_com.dts.freefireth.FFMainActivity
+FF MAX: define.touch.sensivity_com.dts.freefiremax.FFMainActivity
+<objek name="desert eagle"target="head"
+<objek name="M1887"target="head"
+<objek name="M1014"target="head"
+<objek name="SVD"target="head"
+<objek name="Woodpacker="head"
+<objek name="MAG-7"target="head"
+<objek name="SKS"target="head"
+<objek name="SPAS12"target="head"
+<objek name="M500"target="head"
+<objek name:"FAMAS"target=sensibilidade.game
+<objek name:"M4A1"target=sensibilidade.game
+<objek name:"XM8"target=sensibilidade.game
+<objek name:"AUG"target=sensibilidade.game
+<objek name:"AK"target=sensibilidade.game
+<objekname:"PLASMA"target=sensibilidade.jogo
+<objekname:"AN94"target=sensibilidade.jogo
+<objekname:"GROZA"target=sensibilidade.jogo
+<objekname:"M60"target=sensibilidade.jogo
+<objekname:"M14"target=sensibilidade.jogo
+<objekname:"M249"target=sensibilidade.jogo
+<objekname:"PARAFAL"target=sensibilidade.jogo
+<objek name="M1917"alvo=cabeça
+<configuração>?fix.aibot~3D
+<objek target~thompson
+<objek target~mp5
+<objek target~mp40
+<objek target~ump
+<objek target~vetor
+<objek alvo~P90
+<objek target~vss
+<objek target~cg15
+<objek target~gatling
+<objek target~kord
+<objek alvo~arma de escudo
+<objek target~mini uzi
+<objek target~martim-pescador
+<configuração>/sensigame.fixrecoil
+<objek name:"AWM"target=fix.recoil
+<objek name:"kar98k"target=fix.recoil
+<objek name:"M28B"target=fix.recoil
+<configuração>script.fixrecoil
+ro.media.capture.fast.fps=4
+ro.media.capture.slow.fps=120
+ro.media.panorama.defres=3264x1840
+ro.media.panorama.frameres=1280x720

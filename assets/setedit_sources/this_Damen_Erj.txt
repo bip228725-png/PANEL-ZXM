@@ -1,0 +1,15 @@
+ 😴 Creditos: Drako.Xit
+
+ XDPI = 99999.0
+ MOUSEX = OEM
+touchstart = OEM
+gesture/shape_detection = [x1,y1,x2,y2]\n
+ARROW_DOWN = OEM
+S_GESTURE = ("computer",400)
+LINE_HORIZONTAL_HESTURE = 888
+LINE_DOWN_GESTURE = 785
+C_GESTURE = ("computer",999)
+ARROW_UP = OEM
+ARROW_RIGHT = OEM
+GestureHorizontalv = diff
+Gesturedetector = keys

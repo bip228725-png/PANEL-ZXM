@@ -1,0 +1,22 @@
+adicionem
+
+#System table
+TapInterval=0
+TapDragInterval=0
+TapSlop=2527200
+DragMinSwitchSpeed=2527200
+SwipeMaxWidthRatio=1
+MovementSpeedRatio=1
+ZoomSpeedRatio=1
+SwipeTransitionAngleCosine=3.6
+mot.proximity.distance=1
+PointerGesture=true
+PointerVelocityControlParameters=1
+lowThreshold=0
+highThreshold=0
+acceleration=2527200
+QuietInterval=0
+
+esse metodo vai melhorar mais a velocidade de touch do seu cell e do seus apps e pra aqueles que nao acredita faz o teste de benchmark e tire suas duvidas
+
+by 3dy

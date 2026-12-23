@@ -1,0 +1,12 @@
+touch.DragDropInterceptor=drag/drop
+touchX.adjust_drag_drop_threshold=2
+ajust.drag.sensitivity= {"HORIZONTAL_SENSITIVITY:20" ,"VERTICAL_SENSITIVITY:20"}
+Read_from_mouse_pointer= touch
+XDPI=drag-and-drop
+MOUSEX_Clicklock={335.5 "lock"}
+TOUCH_SENSITIVITY= cl_updaterate "128"
+toggle.cl_crosshairsize=1000
+MOUSEX_SENSITIVITY=
+{ m_pitch "0.022" , m_mouseaccel1 "0" ,m_rawinput "0/1" }
+Synaptics-pointing-device=1
+Xdpi = delay 0

@@ -1,0 +1,16 @@
+CÓDIGO
+com.dts/freefireth"precision.alternate
+
+VALOR
+
+{(["
+<Confg>
+ <ConfgString='com.dts.freefireth.FFMainActivity'
+  <Section name="com.dts.freefireth.FFMainActivity"
+"YAxisSensivity"="dw:-60300"
+"PointerSpeed"="dw:-300"
+"CrosshairAccuracy_value"="dw:51726991816"
+"JoystickStability_value"="dw:51726991816"
+Patches.headshots 8x
+MemoryPatch(“libil2cpp.so”, 0x30665456,”790444E3”, 8)
+"])}

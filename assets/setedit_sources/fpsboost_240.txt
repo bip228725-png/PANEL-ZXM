@@ -1,0 +1,54 @@
+ro.product.model: ASUS_ZS673KS
+ro.product.odm.model: ASUS_ZS673KS
+ro.product.system.model: ASUS_ZS673KS
+ro.product.vendor.model: ASUS_ZS673KS
+ro.product.system_ext.model: ASUS_ZS673KS
+ro.product.manufacturer: asus
+R.integer.config_defaultRefreshRate=240
+Settings.System.PEAK_REFRESH_RATE=240
+R.integer.config_defaultPeakRefreshRate=240
+self.displayLink.setPreferredFrameRateRange:CAFrameRateRangeMake=240
+self.displayLink.setPreferredFrameRateRange=240
+self.display.Link.set.Preferred.Frame.Rate.Range=240
+ro.self.display.Link.set.Preferred.Frame.Rate.Range=240
+ro.set.Preferred.Frame.Rate.Range=240
+CAFrameRateRangeMake=240
+Settings.System.MIN_REFRESH_RATE=240
+peak.refresh.rate=240
+peak_refresh_rate=240
+setFrameRate = 240
+set_screen_refresh_rate = 240
+screen.ghz = 240
+screen.hz = 240
+screen_refresh_rate = 240
+user_screen_refresh_rate = 240
+no_vsync = 1
+debug.egl.swapinterval = 0
+debug.gr.swapinterval = 0
+Application.targetFrameRate = 240
+QualitySettings.vSyncCount = 0
+SetVsync0_240FPS = 240
+windowsmgr.max_events_per_sec = 240
+ro.surface_flinger.use_content_detection_for_refresh_rate=240
+ro.surface_flinger.set_touch_timer_ms=0
+ro.surface_flinger.set_idle_timer_ms=0
+ro.surface_flinger.set_display_power_timer_ms=0
+display_refresh_mode=240
+display.refresh.mode=240
+min_refresh_rate=240
+user.screen.refresh.rate=240
+user.refresh.rate=240
+user_refresh_rate=240
+ro.display.ninetyhz=240
+ro.display.hz=240000
+ro.cpufreq.game=1
+persist.sys.NV_FPSLIMIT=240
+persist.sys.NV_POWERMODE=1
+persist.sys.NV_PROFVER=15
+persist.sys.NV_STEREOCTRL=0
+persist.sys.NV_STEREOSEPCHG=0
+persist.sys.NV_STEREOSEP=20
+persist.sys.purgeable_assets=1
+persist.sys.use_16bpp_alpha=1
+ro.Form.Factor=touch
+ro.fps.capsmax=900

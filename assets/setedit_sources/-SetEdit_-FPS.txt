@@ -1,0 +1,32 @@
+*SetEdit +FPS :*
+System table
+sys.config.spcm_enable = false
+sys.config.spcm_kill_skip = true
+sys.config.samp_spcm_enable = false
+sys.config.spcm_db_enable = false
+sys.config.spcm_db_launcher = false
+sys.config.spcm_preload_enable = false
+sys.config.spcm_gcm_kill_enable = false
+ro.hwui.disable_scissor_opt = false
+ro.zygote.disable_gl_preload = false
+ro.hwui.texture_cache_size = 24
+ro.hwui.r_buffer_cache_size = 8
+ro.hwui.fbo_cache_size = 0
+hwui.use_gpu_pixel_buffers = true
+config.disable_rtt = true
+debug.hwui.enable_bp_cache = false
+ro.vendor.smart_dfps = disable
+ro.vendor.dfps = disable
+stable.fps.enable = true
+dont.lower.fps = true
+stabilizer.fps = true
+ro.vendor.dfps.enable = false
+ro.vendor.smart_dfps.enable = false
+persist.sys.ssr.restart_level = 1
+persist.sys.ap.restart_level = 1
+ro.zygote.preload.enable = 0
+ro.zygote.preload.disable = 1
+persist.sys.autoclearsave = 3
+persist.preload.common = 1
+persist.zygote.preload_threads = 3
+#NotasApp

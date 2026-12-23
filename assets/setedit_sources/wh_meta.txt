@@ -1,0 +1,22 @@
+adicionem
+
+#Secure table
+mtklog_path = internal_sd
+com.mediatek.log.mobile.customer = MTK_Internal
+com.mediatek.log.mobile.AllMode = true
+com.mediatek.log.mobile.enabled = false
+com.mediatek.log.modem.enabled = false
+com.mediatek.log.net.enabled = false
+com.mediatek.log.connsysfw.enabled = false
+com.mediatek.log.gpshost.enabled = false
+com.mediatek.log.bthost.enabled = false
+com.mediatek.log.mobile.maxsize = 0
+com.mediatek.log.mobile.totalmaxsize = 0
+com.mediatek.log.modem.maxsize = 0
+com.mediatek.log.net.maxsize = 0
+com.mediatek.log.connsysfw.maxsize = 0
+com.mediatek.log.bthost.maxsize = 0
+
+esse metodo vai desabilitar os logs do seu cell e da sua cpu e pra aqueles que nao acredita faz o teste de benchmark e tire suas duvidas
+
+by 3dy

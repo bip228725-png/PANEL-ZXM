@@ -1,0 +1,32 @@
+Comando
+
+sensitivity.config_com.dts.freefireth.FFMainActivity
+
+Valor
+
+</Android/> <AimLook Grudar 96%> = com.dts.freefireth = 1.80.4 = Registre = AimGrudal 96%/>
+
+</Android/> <Registre> = <AimLook 96% = Sensitivy = AimSeguir 96%/>
+
+["AIM LOOK"]=Sensitivy=AimLook 96%=Dword=99999=com.dts.freefireth/>
+["AIM LOOK"]=Dword=AimLook Grudar + Seguir 96%=Registre=com.dts.freefireth=1.80.4/>
+["AIM LOOK"]=AimLook 96=Sensitivy=AimGrudar + AimSeguir 96%=Dword=09900/>
+
+["ANDROID: AIM LOOK GRUDAR"]=1.80.4
+["ANDROID: AIM LOOK SEGUIR"]=1.80.4
+
+["AIM LOOK"]=AimLook Grudar 96%=Sensitivy Value=99999=Registre=AimLook Seguir 96%/>
+["AIM LOOK"]=Dword=AimLook Seguir 96% + AimLook Puxar 96%=com.dts.freefireth=Setting/>
+["AIM LOOK"]=Sensitivy=AimLook 96% + AimLook Grudar 96% + AimLook Puxar 96% + AimLook Seguir 96%/>
+
+["ANDROID: AIM LOOK GRUDAR"]=1.80.4
+["ANDROID: AIM LOOK SEGUIR"]=1.80.4
+
+["AIM LOOK"]=AimLook Grudar 96%=Value Sensitivy=999 =Registre=com.dts.freefireth/>
+["AIM LOOK"]=Sensitivy=AimLook 96% = Registre AimGrudar 96/=com.dts.freefireth=/1.80.4/>
+["AIM LOOK"]=Dword Aim Look 94=String AimLook 96% Grudar=com.dts.freefireth=String Value/>
+
+</AimLook On/>
+</AimLook Of/>
+</AimLook True/>
+</Full + Null/>

@@ -1,0 +1,10 @@
+touch.echo =
+echo 7035 > /sys/class/touch/switch/set_touchscreen
+echo 8002 > /sys/class/touch/switch/set_touchscreen
+echo 11000 > /sys/class/touch/switch/set_touchscreen
+echo 13060 > /sys/class/touch/switch/set_touchscreen
+echo 14005 > /sys/class/touch/switch/set_touchscreen
+
+Xdpi.delay = 0
+
+{lmk}minfree = "21816,29088,36360,43632,50904,65448"

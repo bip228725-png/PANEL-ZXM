@@ -18,6 +18,10 @@ jobs:
           distribution: temurin
           java-version: '17'
 
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
       - name: Install dependencies
         run: |
           sudo apt-get update
@@ -25,19 +29,22 @@ jobs:
             git zip unzip \
             build-essential autoconf libtool \
             pkg-config zlib1g-dev libffi-dev \
-            libssl-dev cmake
+            libssl-dev cmake libncurses5
 
       - name: Install Buildozer
         run: |
-          pip install --user buildozer cython==0.29.36
+          python -m pip install --user buildozer==1.5.0 cython==0.29.36
 
       - name: Build APK
         run: |
           export PATH="$HOME/.local/bin:$PATH"
+          python -m compileall -q main.py settings_manager.py
+          python -m unittest discover -s tests -v
           buildozer android debug
 
       - uses: actions/upload-artifact@v4
         with:
           name: PANEL-ZXM-APK
           path: bin/*.apk
+          if-no-files-found: error
           

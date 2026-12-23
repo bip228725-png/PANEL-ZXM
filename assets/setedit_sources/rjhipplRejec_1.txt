@@ -1,0 +1,3 @@
+RenderOutline= true
+RenderType= Transparent
+improvedRender = performance

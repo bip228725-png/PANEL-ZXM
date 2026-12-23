@@ -1,0 +1,43 @@
+Method: memory tuning
+System table
+dalvik.vm.dex2oat-swap = false
+dalvik.vm.heapstartsize = 8m
+dalvik.vm.heapgrowthlimit = 192m
+dalvik.vm.heapsize = 512m
+dalvik.vm.heaptargetutilization = 0.75
+dalvik.vm.heapminfree = 512k
+dalvik.vm.heapmaxfree = 8m
+
+Method: forced CPU overclock
+ro.removethermal.remove = true
+ro.mtk.removethermal = true
+ro.thermals.off = false
+ro.cpu.nooc = false
+ro.cpu.budget = false
+ro.cpu.paidoverclocking = true
+ro.cpu.class = FlagShip
+ro.data.large.tcp.window.size = true
+ro.ril.set.mtu1472 = 1
+R.integer.config_defaultRefreshRate = 90
+Settings.System.PEAK_REFRESH_RATE = 0
+R.integer.config_defaultPeakRefreshRate = 90
+Settings.System.MIN_REFRESH_RATE = 0
+pm.dexopt.first-boot = speed
+pm.dexopt.install = speed
+pm.dexopt.bg-dexopt = speed
+pm.dexopt.boot = speed
+
+Method: RAM flush
+ro.config.low_ram = true
+ro.lmk.low_ram = true
+force_clk_on = 1
+thermal_pwrlevel = 0
+force_bus_on = 1
+force_no_nap = 1
+devfreq/powervrboost = 4
+force_rail_on = 1
+bus_split = 1
+throttling = 0
+enable_lmk = 1
+enable_adaptive_lmk = 1
+{lmk}minfree = 21816,29088,36360,43632,50904,65448
