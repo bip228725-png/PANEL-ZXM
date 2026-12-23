@@ -17,9 +17,9 @@ orientation = portrait
 fullscreen = 0
 
 android.api = 34
-android.minapi = 26
+android.minapi = 23
 android.ndk = 28c
-android.archs = arm64-v8a
+android.archs = arm64-v8a, armeabi-v7a
 android.add_src = android/src/main/java
 android.extra_manifest_xml = android/extra_manifest.xml
 android.gradle_dependencies = dev.rikka.shizuku:api:13.1.5,dev.rikka.shizuku:provider:13.1.5
