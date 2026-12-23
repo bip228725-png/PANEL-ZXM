@@ -18,6 +18,7 @@ fullscreen = 0
 
 android.api = 34
 android.minapi = 23
+android.ndk_api = 26
 android.ndk = 28c
 android.archs = arm64-v8a, armeabi-v7a
 android.add_src = android/src/main/java
