@@ -183,6 +183,11 @@ class ZXMApp(App):
         self.render()
         if self.data["keep"]:
             self.keep_screen(True)
+        try:
+            from android import activity
+            activity.bind(on_activity_result=self.on_activity_result)
+        except Exception:
+            pass
         Window.bind(on_keyboard=self.key)
         Clock.schedule_once(self.check_shizuku, 0.5)
         return root
@@ -879,37 +884,59 @@ class ZXMApp(App):
         try:
             from jnius import autoclass
             activity = autoclass("org.kivy.android.PythonActivity").mActivity
-            picker = autoclass("org.zxm.panelzxm.ImportTextActivity")
-            picker.open(activity)
-            Clock.schedule_interval(self.poll_import, 0.4)
+            intent = autoclass("android.content.Intent")
+            action_open = intent.ACTION_OPEN_DOCUMENT
+            picker = autoclass("android.content.Intent")(action_open)
+            picker.addCategory(intent.CATEGORY_OPENABLE)
+            picker.setType("text/plain")
+            activity.startActivityForResult(picker, 2288)
         except Exception as error:
             self.notice(f"TXT picker unavailable: {error}")
 
-    def poll_import(self, _dt):
+    def on_activity_result(self, request_code, result_code, data):
+        if request_code != 2288 or data is None:
+            return
         try:
             from jnius import autoclass
-            picker = autoclass("org.zxm.panelzxm.ImportTextActivity")
-            error = picker.takeError()
-            if error:
-                self.notice("Import failed: " + str(error))
-                return False
-            text = picker.takeText()
-            if text is None:
-                return not bool(picker.isFinished())
-            if len(str(text).encode("utf-8")) > 512 * 1024:
-                self.notice("Import failed: text file is larger than 512 KiB.")
-                return False
+            result_ok = autoclass("android.app.Activity").RESULT_OK
+            if result_code != result_ok:
+                return
+            activity = autoclass("org.kivy.android.PythonActivity").mActivity
+            uri = data.getData()
+            if uri is None:
+                self.notice("Import failed: no text file was selected.")
+                return
+            stream = activity.getContentResolver().openInputStream(uri)
+            if stream is None:
+                self.notice("Import failed: selected file could not be opened.")
+                return
+            BufferedReader = autoclass("java.io.BufferedReader")
+            InputStreamReader = autoclass("java.io.InputStreamReader")
+            reader = BufferedReader(InputStreamReader(stream, "UTF-8"))
+            lines = []
+            total_bytes = 0
+            while True:
+                line = reader.readLine()
+                if line is None:
+                    break
+                text_line = str(line)
+                total_bytes += len(text_line.encode("utf-8")) + 1
+                if total_bytes > 512 * 1024:
+                    reader.close()
+                    self.notice("Import failed: text file is larger than 512 KiB.")
+                    return
+                lines.append(text_line)
+            reader.close()
+            text = "\n".join(lines)
             number = len(self.data["imports"]) + 1
-            self.data["imports"].append({"name": f"Imported {number}.txt", "text": str(text)})
+            self.data["imports"].append({"name": f"Imported {number}.txt", "text": text})
             self.data["imports"] = self.data["imports"][-20:]
             self.save()
             self.catalog = self.load_catalog()
             self.render()
             self.notice("TXT imported and classified. No commands were executed.")
-            return False
         except Exception as error:
             self.notice(f"Import failed: {error}")
-            return False
 
     def rescan(self, *_):
         self.catalog = self.load_catalog()
